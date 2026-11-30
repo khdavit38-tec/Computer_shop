@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="assets/css/bootstrap.css">
+   <link rel="stylesheet" href="assets/css/bootstrap-grid.css">
+   <link rel="stylesheet" href="assets/css/custom.css">
+   <link rel="stylesheet" href="/assets/css/custom1.css">
+</head>
+
+<body>
+
+   <!-- header of website  -->
+   <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary ">
+         <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+               <img src="assets/image/logos/T1.png" width="100px">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+               data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+               aria-label="Toggle navigation">
+               <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+               <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                     <a class="nav-link" aria-current="page" href="index.html">ទំព័រដើម</a>
+                  </li>
+                  <li class="nav-item">
+                
+                     <a class="nav-link ,btn btn-primary" href="about.html">អំពីពួកយើង</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="about.html">ទំនាក់ទំនង</a>
+                  </li>
+                  <li class="nav-item dropdown">
+                     <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        ប្រភេទទំនិញ
+                     </a>
+                     <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="keyboard.html">Keyboard</a></li>
+                        <li><a class="dropdown-item" href="computer.html">Computer</a></li>
+                        <li>
+                           <hr class="dropdown-divider">
+                        </li>
+
+                        <li><a class="dropdown-item" href="mouse.html">Mouse</a></li>
+                         <li><a class="dropdown-item" href="monitor.html">Monitor</a></li>
+                     </ul>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="about.html">អំពីពួកយើង</a>
+                  </li>
+               </ul>
+               <form class="d-flex" role="search">
+                  <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                  <button class="btn btn-outline-success" type="submit">Search</button>
+               </form>
+            </div>
+         </div>
+      </nav>
+   </header>
+   <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+         <div class="carousel-item active">
+            <img src="assets/image/banners/b4.jpg" class="d-block w-100" width="100%">
+         </div>
+         <div class="carousel-item">
+            <img src="assets/image/banners/b2.jpg" class="d-block w-100" width="100%">
+         </div>
+         <div class="carousel-item">
+            <img src="assets/image/banners/b3.jpg" class="d-block w-100" width="100%">
+         </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+         data-bs-slide="prev">
+         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+         data-bs-slide="next">
+         <span class="carousel-control-next-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Next</span>
+      </button>
+   </div>
+
+   <!-- end header of website  -->
+   <!-- start body of website -->
+   <section class="section ">
+      <div class="container-fluid">
+         <div class="row gx-3 gy-3 mt-1 mb-3">
+            <div class="col-3 col-mb-4 col-lg-3 col-col-xl-1-2">
+               <div class="card product-card">
+                  <img src="assets/image/products/Keyboard/t1.jpg" class="card-product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Keyboard X68 Max</b></h5>
+                     <h3 class="text"><s>30$</s> 23$</h3>
+
+
+                     <p class="card-text"> Keyboard X68 Max ក្តារចុចមេកានិចសម្រាប់លេងហ្គេម (RGB) ដែលអាចដោះដូរ Switch បាន (Hot-Swappable) ប្រភេទ Blue Switch មានភ្លើងបំភ្លឺ និងប្រើខ្សែ (សម្រាប់កុំព្យូទ័រយួរដៃ/ទំហំតូច)</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X68 Max', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+
+            <div class="col-3 ">
+               <div class="card product-card"> 
+                  <img src="assets/image/products/Keyboard/t3.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Keyboard Gravity</b></h5>
+                     <h3 class="text"><s>130$</s> 93$</h3><br>
+                     <p class="card-text"> ក្តារចុចមេកានិចសម្រាប់លេងហ្គេម (RGB) ដែលអាចដោះដូរ Switch បាន (Hot-Swappable) ប្រភេទ Blue Switch មានភ្លើងបំភ្លឺ និងប្រើខ្សែ (សម្រាប់កុំព្យូទ័រយួរដៃ/ទំហំតូច)</p>
+                    <button class="btn-buy" onclick="openCart('Keyboard Gravity', 93)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Keyboard/t4.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Keyboard AK 820</b></h5>
+                     <h3 class="text"><s>21$</s> 17$</h3>
+                     <p class="card-text"> Keyboard AK 820 ក្តារចុចមេកានិចសម្រាប់លេងហ្គេម (RGB) ដែលអាចដោះដូរ Switch បាន (Hot-Swappable) ប្រភេទ Blue Switch មានភ្លើងបំភ្លឺ និងប្រើខ្សែ (សម្រាប់កុំព្យូទ័រយួរដៃ/ទំហំតូច)</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard AK 820', 17)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Keyboard/t5.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Keyboard Keyboard Gravity</b></h5>
+                     <h3 class="text"><s>230$</s> 214$</h3><br>
+                     <p class="card-text"> ក្តារចុចមេកានិចសម្រាប់លេងហ្គេម (RGB) ដែលអាចដោះដូរ Switch បាន (Hot-Swappable) ប្រភេទ Blue Switch មានភ្លើងបំភ្លឺ និងប្រើខ្សែ (សម្រាប់កុំព្យូទ័រយួរដៃ/ទំហំតូច)</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard Keyboard Gravity', 214)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Keyboard/t7.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Keyboard AULA F90 PRO</b></h5>
+                     <h3 class="text"><s>35$</s> 32$</h3>
+                     <p class="card-text">ក្តារចុចមេកានិចឥតខ្សែដែលអាចកំណត់មុខងារបាន (៣របៀប) សម្រាប់ប្រើប្រាស់ក្នុងការិយាល័យ ការលេងហ្គេម និងកីឡាអេឡិចត្រូនិក (E-Sports) ជាពិសេសគឺសម្រាប់ហ្គេមបាញ់ប្រហារ (FPS)។</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard AULA F90 PRO', 32)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Keyboard/t11.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Keyboard AULA F75 mAX</b></h5>
+                     <h3 class="text"><s>55$</s> 42$</h3>
+                     <p class="card-text">ក្តារចុចមេកានិចឥតខ្សែដែលអាចកំណត់មុខងារបាន (៣របៀប) សម្រាប់ប្រើប្រាស់ក្នុងការិយាល័យ ការលេងហ្គេម និងកីឡាអេឡិចត្រូនិក (E-Sports) ជាពិសេសគឺសម្រាប់ហ្គេមបាញ់ប្រហារ (FPS)។</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard AULA F75 mAX', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Keyboard/t8.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Keyboard X ULTRA</b></h5>
+                     <h3 class="text"><s>50$</s> 47$</h3>
+                     <p class="card-text">ក្តារចុចមេកានិចឥតខ្សែដែលអាចកំណត់មុខងារបាន (៣របៀប) សម្រាប់ប្រើប្រាស់ក្នុងការិយាល័យ ការលេងហ្គេម និងកីឡាអេឡិចត្រូនិក (E-Sports) ជាពិសេសគឺសម្រាប់ហ្គេមបាញ់ប្រហារ (FPS)។</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+
+            <div class="col-3" >
+               <div class="card product-card">
+                  <img src="assets/image/products/Keyboard/t9.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Keyboard 61 KEY</b></h5>
+                     <h3 class="text"><s>13$</s> 10$</h3>
+                     <p class="card-text">ក្តារចុចមេកានិច (Mechanical Keyboard) ទំហំតូច ៦១គ្រាប់ចុច សម្រាប់លេងហ្គេម មានភ្លើង RGB និងប៊ូតុងប្រភេទ Blue Switch ដែលអាចដោះដូរបាន (Hot-Swappable) ប្រើខ្សែតភ្ជាប់។</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Laptop/t2.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Laptop ROG Strix G18</b></h5>
+                     <h3 class="text"><s>3500$</s> 3323$</h3>
+                     <p class="card-text">កុំព្យូទ័រកម្លាំងខ្លាំងល្អដែរបំពាក់មកជាមួយ Intel i9 14th Gen.RTX 5070 12GB .2K plers </p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+                        <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Laptop/t8.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Laptop ROG Strix G17</b></h5>
+                     <h3 class="text"><s>3500$</s> 3323$</h3>
+                     <p class="card-text">កុំព្យូទ័រកម្លាំងខ្លាំងល្អដែរបំពាក់មកជាមួយ Intel i7 12th Gen.RTX 3050TI 6GB .2K </p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+                        <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Laptop/t7.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Laptop ROG Strix G16</b></h5>
+                     <h3 class="text"><s>1800$</s> 1423$</h3>
+                     <p class="card-text">កុំព្យូទ័រកម្លាំងខ្លាំងល្អដែរបំពាក់មកជាមួយ Intel i9 14th Gen.RTX 5060 12GB .2K plers </p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Laptop/t4.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Laptop MSI Gaming</b></h5>
+                     <h3 class="text"><s>2500$</s> 2030$</h3>
+                     <p class="card-text">កុំព្យូទ័រកម្លាំងខ្លាំងល្អដែរបំពាក់មកជាមួយ Intel i9 14th Gen.RTX 4090 12GB OLED</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Laptop/t.3.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Laptop Lanovo LOQ</b></h5>
+                     <h3 class="text"><s>749$</s> 899$</h3>
+                     <p class="card-text">កុំព្យូទ័រកម្លាំងខ្លាំងល្អដែរបំពាក់មកជាមួយ Intel i5 13th Gen.RTX 3060 6GB FUll HD</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Laptop/t6.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b> Laptop ZEPHYR</b></h5>
+                     <h3 class="text"><s>1300$</s> 1230$</h3>
+                     <p class="card-text">កុំព្យូទ័រកម្លាំងខ្លាំងល្អដែរបំពាក់មកជាមួយ Intel Core i7 14th Gen.RTX 4060 8GB OLED </p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Laptop/t1.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Laptop ROG Strix G17</b></h5>
+                     <h3 class="text"><s>1699$</s> 1499$</h3>
+                     <p class="card-text">កុំព្យូទ័រកម្លាំងខ្លាំងល្អដែរបំពាក់មកជាមួយ Intel i7 13th Gen.RTX 4060 6GB .2K </p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Laptop/t3.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Laptop VIVO BOOK</b></h5>
+                     <h3 class="text"><s>640$</s> 599$</h3>
+                     <p class="card-text">កុំព្យូទ័រកម្លាំងខ្លាំងល្អដែរបំពាក់មកជាមួយ Intel i5 12th Gen.RTX 3050 6GB .OLED </p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Monitor/m1.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Monitor</b></h5>
+                     <h3 class="text"><s>120$</s> 99$</h3>
+                     <p class="card-text">អេក្រង់បង្ហាញចល័តទំហំ 13.3 អ៊ីញ ប្រភេទ IPS (144Hz) សម្រាប់ប្រើជាអេក្រង់ទីពីរ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+                        <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Monitor/m2.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Monitor</b></h5>
+                     <h3 class="text"><s>120$</s> 99$</h3>
+                     <p class="card-text">អេក្រង់បង្ហាញចល័តទំហំ 13.3 អ៊ីញ ប្រភេទ IPS (144Hz) សម្រាប់ប្រើជាអេក្រង់ទីពីរ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+                        <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Monitor/m3.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Monitor</b></h5>
+                     <h3 class="text"><s>150$</s> 129$</h3>
+                     <p class="card-text">អេក្រង់បង្ហាញចល័តទំហំ 15.6 អ៊ីញ ប្រភេទ 4K (144Hz) សម្រាប់ប្រើជាអេក្រង់ទីពីរ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Monitor/m4.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Monitor</b></h5>
+                     <h3 class="text"><s>120$</s> 109$</h3>
+                     <p class="card-text">អេក្រង់បង្ហាញចល័តទំហំ 15.6 អ៊ីញ ប្រភេទ 2K (144Hz) សម្រាប់ប្រើជាអេក្រង់ទីពីរ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Monitor/m5.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Monitor TUF Gaming</b></h5>
+                     <h3 class="text"><s>540$</s> 499$</h3>
+                     <br>
+                     <p class="card-text">អេក្រង់កុំព្យូទ័រសម្រាប់លេងហ្គេម ទំហំ ២៧ អ៊ីញ (2K, 144Hz) និងអេក្រង់កោងសម្រាប់កុំព្យូទ័រលើតុ ឬកុំព្យូទ័រយួរដៃការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Monitor/m6.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Monitor TUF Gaming</b></h5>
+                     <h3 class="text"><s>540$</s> 499$</h3>
+                     <br>
+                     <p class="card-text">អេក្រង់កុំព្យូទ័រសម្រាប់លេងហ្គេម ទំហំ ២៧ អ៊ីញ (2K, 144Hz) និងអេក្រង់កោងសម្រាប់កុំព្យូទ័រលើតុ ឬកុំព្យូទ័រយួរដៃការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Monitor/m8.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Monitor ROG Gaming</b></h5>
+                     <h3 class="text"><s>640$</s> 599$</h3><br>
+                     <p class="card-text">អេក្រង់កុំព្យូទ័រ Gaming ទំហំ 24 អ៊ីញ កម្រិតភាពច្បាស់ 2K (អត្រា Refresh Rate 188Hz) និងអេក្រង់កោងសម្រាប់កុំព្យូទ័រលើតុ ឬកុំព្យូទ័រយួរដៃការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+                        <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Monitor/m7.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Monitor ROG Gaming</b></h5>
+                     <h3 class="text"><s>640$</s> 599$</h3><br>
+                     <p class="card-text">អេក្រង់កុំព្យូទ័រ Gaming ទំហំ 31.5 អ៊ីញ កម្រិតភាពច្បាស់ 2K (អត្រា Refresh Rate 244Hz) និងអេក្រង់កោងសម្រាប់កុំព្យូទ័រលើតុ ឬកុំព្យូទ័រយួរដៃការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Mouse/m1.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Mouse AULA V9</b></h5>
+                         <h3 class="text"><s>230$</s> 199$</h3>
+                     <p class="card-text">កណ្ដុរឥតខ្សែ Wolf Spider Sc620 (Bluetooth/Wireless) ទម្ងន់ស្រាល មានរចនាប័ទ្មប្រហោង និងអាចប្រើបាន ៣ របៀប (Three-Mode) - សម្រាប់កុំព្យូទ័រយួរដៃហ្គេម និងកុំព្យូទ័រលើតុការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Mouse/m2.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Mouse X6</b></h5>
+                         <h3 class="text"><s>15$</s> 12$</h3>
+                     <p class="card-text">កណ្ដុរឥតខ្សែ Wolf Spider Sc620 (Bluetooth/Wireless) ទម្ងន់ស្រាល មានរចនាប័ទ្មប្រហោង និងអាចប្រើបាន ៣ របៀប (Three-Mode) - សម្រាប់កុំព្យូទ័រយួរដៃហ្គេម និងកុំព្យូទ័រលើតុការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Mouse/m4.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Mouse </b></h5>
+                         <h3 class="text"><s>20$</s> 18$</h3>
+                     <p class="card-text">កណ្ដុរឥតខ្សែ Wolf Spider Sc620 (Bluetooth/Wireless) ទម្ងន់ស្រាល មានរចនាប័ទ្មប្រហោង និងអាចប្រើបាន ៣ របៀប (Three-Mode) - សម្រាប់កុំព្យូទ័រយួរដៃហ្គេម និងកុំព្យូទ័រលើតុការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3">
+               <div class="card product-card">
+                  <img src="assets/image/products/Mouse/m5.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Mouse REDRAGON</b></h5>
+                         <h3 class="text"><s>25$</s> 22$</h3>
+                     <p class="card-text">កណ្ដុរឥតខ្សែ Wolf Spider Sc620 (Bluetooth/Wireless) ទម្ងន់ស្រាល មានរចនាប័ទ្មប្រហោង និងអាចប្រើបាន ៣ របៀប (Three-Mode) - សម្រាប់កុំព្យូទ័រយួរដៃហ្គេម និងកុំព្យូទ័រលើតុការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+            <div class="col-3" id="about">
+               <div class="card product-card">
+                  <img src="assets/image/products/Mouse/m6.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Mouse V</b></h5>
+                         <h3 class="text"><s>30$</s> 27$</h3>
+                     <p class="card-text">កណ្ដុរឥតខ្សែ Wolf Spider Sc620 (Bluetooth/Wireless) ទម្ងន់ស្រាល មានរចនាប័ទ្មប្រហោង និងអាចប្រើបាន ៣ របៀប (Three-Mode) - សម្រាប់កុំព្យូទ័រយួរដៃហ្គេម និងកុំព្យូទ័រលើតុការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+                        <div class="col-3" id="about">
+               <div class="card product-card">
+                  <img src="assets/image/products/Mouse/m7.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Mouse</b></h5>
+                         <h3 class="text"><s>30$</s> 27$</h3>
+                     <p class="card-text">កណ្ដុរឥតខ្សែ Wolf Spider Sc620 (Bluetooth/Wireless) ទម្ងន់ស្រាល មានរចនាប័ទ្មប្រហោង និងអាចប្រើបាន ៣ របៀប (Three-Mode) - សម្រាប់កុំព្យូទ័រយួរដៃហ្គេម និងកុំព្យូទ័រលើតុការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Keyboard X ULTRA', 23)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+                        <div class="col-3" id="about">
+               <div class="card product-card">
+                  <img src="assets/image/products/Mouse/m8.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Mouse ROG</b></h5>
+                         <h3 class="text"><s>30$</s> 27$</h3>
+                     <p class="card-text">កណ្ដុរឥតខ្សែ Wolf Spider Sc620 (Bluetooth/Wireless) ទម្ងន់ស្រាល មានរចនាប័ទ្មប្រហោង និងអាចប្រើបាន ៣ របៀប (Three-Mode) - សម្រាប់កុំព្យូទ័រយួរដៃហ្គេម និងកុំព្យូទ័រលើតុការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Mouse ROG', 47)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+                        <div class="col-3" id="about">
+               <div class="card product-card">
+                  <img src="assets/image/products/Mouse/m9.jpg" class="card-img-top product-image" width="100%">
+                  <div class="card-body">
+                     <h5 class="card-title"> <b>Mouse V1</b></h5>
+                         <h3 class="text"><s>30$</s> 27$</h3>
+                     <p class="card-text">កណ្ដុរឥតខ្សែ Wolf Spider Sc620 (Bluetooth/Wireless) ទម្ងន់ស្រាល មានរចនាប័ទ្មប្រហោង និងអាចប្រើបាន ៣ របៀប (Three-Mode) - សម្រាប់កុំព្យូទ័រយួរដៃហ្គេម និងកុំព្យូទ័រលើតុការិយាល័យ</p>
+                     <button class="btn-buy" onclick="openCart('Mouse V1', 27)">ទិញ</button>
+                  </div>
+               </div>
+            </div>
+
+         </div>
+      </div>
+
+   </section>
+  
+   <!-- end body of website  -->
+
+   <!-- start footer of website -->
+
+   <footer class="">
+      
+    <div class="container-fluid footer">
+
+        <div class="left-section">
+            <div class="brand-name">DP STORE </div><br>
+            <ul class="contact-list">
+                <li class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Smart : 098 438 576</span>
+                </li>
+                <li class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Cellcard : 089 879 577</span>
+                </li>
+                <li class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Metfone : 067 746 420</span>
+                </li>
+            </ul>
+            
+        </div>
+               
+
+            <div class="modal-overlay" id="cartModal">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3>កន្ត្រកទំនិញ</h3>
+                <span class="close-btn" onclick="closeCart()">&times;</span>
+            </div>
+            <div class="cart-item">
+                <div class="item-info">
+                    <strong id="cartItemName">ឈ្មោះទំនិញ</strong>
+                    <div class="item-price-text">តម្លៃ: <span id="unitPrice">0</span>$</div>
+                </div>
+                <div class="qty-controls">
+                    <button class="qty-btn" onclick="changeQty(-1)">-</button>
+                    <span class="qty-value" id="qty">1</span>
+                    <button class="qty-btn" onclick="changeQty(1)">+</button>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="total-price">
+                    <span>តម្លៃសរុប:</span>
+                    <span class="total-amount"><span id="totalPrice">0</span>$</span>
+                </div>
+                <button class="btn-checkout" onclick="checkout()">ទូទាត់ប្រាក់</button>
+            </div>
+        </div>
+    </div>
+
+        <div class="right-section">
+            <div class="address-title">ទំនាក់ទំនង​( Contact ):</div><br>
+     <div class="social-media">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+        </div>
+
+                  <div class="footer-content">
+         <div class="row">
+            <div class="col-md-6">
+               <p>&copy; 2026  DP Computer. All rights reserved.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+               <ul class="list-inline mb-0">
+                  <li class="list-inline-item"><a href="#">Privacy Policy</a></li>
+                  <li class="list-inline-item"><a href="#">Terms of Service</a></li>
+                  <li class="list-inline-item"><a href="#">Contact Us</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+    </div>
+
+  
+   </footer>
+
+    
+<script src="assets/js/bootstrap1.js"></script>
+   <script src="assets/js/bootstrap.js"></script>
+   <script src="assets/js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
